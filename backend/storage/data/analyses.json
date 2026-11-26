@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "d3ccf575-d75c-4827-91f8-b1c53ad8c5d4",
+    "resume_id": null,
+    "overall_score": 53,
+    "score_label": "Needs Polish",
+    "summary_evaluation": {
+      "score": 45,
+      "feedback": "Your summary provides an initial overview but can be sharper and more metric-driven.",
+      "strengths": [],
+      "improvements": [
+        "Add a concise 3-4 sentence professional summary highlighting core expertise."
+      ]
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 35,
+      "feedback": "Projects and academic milestones need enhanced technical descriptions.",
+      "strengths": [],
+      "improvements": [
+        "Specify educational qualification, graduation year, and degree specialization.",
+        "Feature 2-3 substantial capstone or real-world projects showing end-to-end technical execution."
+      ]
+    },
+    "weaknesses_and_missing": [
+      "Lack of quantifiable impact metrics (percentages, speedups, users served, or cost reductions).",
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Thin experience and project section; needs additional practical demonstrations of skill."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [],
+      "missing": [
+        "software",
+        "engineer"
+      ],
+      "match_percentage": 20,
+      "top_recommended_keywords": [
+        "software",
+        "engineer"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:00:03.843529",
+    "_id": "d3ccf575-d75c-4827-91f8-b1c53ad8c5d4",
+    "user_id": "anonymous",
+    "resume_name": "Alex Morgan",
+    "target_job": "Software engineer"
+  },
+  {
+    "id": "ecbcf35d-5e12-4938-9e1e-208cca1cf055",
+    "resume_id": "demo-resume-1",
+    "overall_score": 82,
+    "score_label": "Strong",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 95,
+      "feedback": "Strong tech foundation identified with good stack coverage.",
+      "strengths": [
+        "Found 17 relevant technical keywords (python, javascript, typescript, react)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Bachelor of Science in Computer Science from University of Texas at Austin",
+        "Includes 2 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Bullet points could further emphasize business outcomes alongside engineering outputs."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "typescript",
+        "react",
+        "git",
+        "full",
+        "stack",
+        "software",
+        "rest"
+      ],
+      "missing": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis",
+        "relational",
+        "document",
+        "databases"
+      ],
+      "match_percentage": 47,
+      "top_recommended_keywords": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:01:13.217935",
+    "_id": "ecbcf35d-5e12-4938-9e1e-208cca1cf055",
+    "user_id": "anonymous",
+    "resume_name": "Alex Morgan",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "9aa1660a-3d97-4de6-9f06-0dbc7feeab53",
+    "resume_id": "demo-resume-1",
+    "overall_score": 82,
+    "score_label": "Strong",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 95,
+      "feedback": "Strong tech foundation identified with good stack coverage.",
+      "strengths": [
+        "Found 17 relevant technical keywords (python, javascript, typescript, react)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Bachelor of Science in Computer Science from University of Texas at Austin",
+        "Includes 2 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Bullet points could further emphasize business outcomes alongside engineering outputs."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "typescript",
+        "react",
+        "git",
+        "full",
+        "stack",
+        "software",
+        "rest"
+      ],
+      "missing": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis",
+        "relational",
+        "document",
+        "databases"
+      ],
+      "match_percentage": 47,
+      "top_recommended_keywords": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:01:13.219791",
+    "_id": "9aa1660a-3d97-4de6-9f06-0dbc7feeab53",
+    "user_id": "anonymous",
+    "resume_name": "Alex Morgan",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "2c06638f-9854-4932-bf9f-1c950edbc315",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:04:22.298478",
+    "_id": "2c06638f-9854-4932-bf9f-1c950edbc315",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "ccad1af3-c259-444e-aeeb-3af279616137",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:23:25.469905",
+    "_id": "ccad1af3-c259-444e-aeeb-3af279616137",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "a23d3f17-395c-4e3d-b1d0-24068f2756c6",
+    "resume_id": "demo-resume-1",
+    "overall_score": 65,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 45,
+      "feedback": "Your summary provides an initial overview but can be sharper and more metric-driven.",
+      "strengths": [],
+      "improvements": [
+        "Add a concise 3-4 sentence professional summary highlighting core expertise."
+      ]
+    },
+    "technical_skills_analysis": {
+      "score": 95,
+      "feedback": "Strong tech foundation identified with good stack coverage.",
+      "strengths": [
+        "Found 13 relevant technical keywords (python, javascript, typescript, react)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 80,
+      "feedback": "Identified areas where action verbs and active voice will boost readability.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": [
+        "Remove first-person pronouns ('I', 'my') to follow standard resume convention."
+      ]
+    },
+    "education_projects_analysis": {
+      "score": 35,
+      "feedback": "Projects and academic milestones need enhanced technical descriptions.",
+      "strengths": [],
+      "improvements": [
+        "Specify educational qualification, graduation year, and degree specialization.",
+        "Feature 2-3 substantial capstone or real-world projects showing end-to-end technical execution."
+      ]
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification.",
+      "Thin experience and project section; needs additional practical demonstrations of skill."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "typescript",
+        "react",
+        "git",
+        "rest api",
+        "full",
+        "requirements",
+        "rest",
+        "apis",
+        "document"
+      ],
+      "missing": [
+        "junior",
+        "stack",
+        "software",
+        "engineer.",
+        "relational",
+        "databases",
+        "strong"
+      ],
+      "match_percentage": 58,
+      "top_recommended_keywords": [
+        "junior",
+        "stack",
+        "software",
+        "engineer.",
+        "relational"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:31:24.414668",
+    "_id": "a23d3f17-395c-4e3d-b1d0-24068f2756c6",
+    "user_id": "anonymous",
+    "resume_name": "ENHANCEMENT ASSISTANT",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "a66ce73f-b004-4a3f-83bd-d51d45d64a5d",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:31:58.246897",
+    "_id": "a66ce73f-b004-4a3f-83bd-d51d45d64a5d",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "df17594d-5d83-4ee4-88a5-3bdfc3f09691",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-20T18:47:51.965528",
+    "_id": "df17594d-5d83-4ee4-88a5-3bdfc3f09691",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "bce11dc8-6d82-49ca-a56c-2ec12267adf4",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-21T07:00:34.851301",
+    "_id": "bce11dc8-6d82-49ca-a56c-2ec12267adf4",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "e5883b6d-8c4d-4bec-8e6c-a21ed03e9a3b",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-23T10:17:54.063856",
+    "_id": "e5883b6d-8c4d-4bec-8e6c-a21ed03e9a3b",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "565f7c58-aed3-457b-8c98-655fcf0a14ef",
+    "resume_id": "sample-fresher",
+    "overall_score": 84,
+    "score_label": "Strong",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation"
+      ],
+      "improvements": [
+        "Expand summary to capture years of focus, top technical domains, and measurable impact."
+      ]
+    },
+    "technical_skills_analysis": {
+      "score": 95,
+      "feedback": "Strong tech foundation identified with good stack coverage.",
+      "strengths": [
+        "Found 12 relevant technical keywords (python, javascript, react, aws)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 86,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": [
+        "Replace passive phrasing ('assisted with') with decisive action verbs ('Spearheaded', 'Engineered')."
+      ]
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Bachelor of Science in Computer Science from University of Texas at Austin",
+        "Includes 2 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Bullet points could further emphasize business outcomes alongside engineering outputs."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "react",
+        "git",
+        "full",
+        "stack",
+        "engineer",
+        "automated"
+      ],
+      "missing": [
+        "junior",
+        "seeking",
+        "proficiency",
+        "restful",
+        "apis",
+        "testing."
+      ],
+      "match_percentage": 53,
+      "top_recommended_keywords": [
+        "junior",
+        "seeking",
+        "proficiency",
+        "restful",
+        "apis"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-23T10:18:29.208434",
+    "_id": "565f7c58-aed3-457b-8c98-655fcf0a14ef",
+    "user_id": "anonymous",
+    "resume_name": "Alex Morgan",
+    "target_job": "Junior Full Stack Engineer seeking proficiency in Python, React, RESTful APIs, Git, and automated testing."
+  },
+  {
+    "id": "83c1c6da-b323-4444-a7f0-a11bd24ec950",
+    "resume_id": "demo-resume-1",
+    "overall_score": 82,
+    "score_label": "Strong",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 95,
+      "feedback": "Strong tech foundation identified with good stack coverage.",
+      "strengths": [
+        "Found 17 relevant technical keywords (python, javascript, typescript, react)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Bachelor of Science in Computer Science from University of Texas at Austin",
+        "Includes 2 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Bullet points could further emphasize business outcomes alongside engineering outputs."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "typescript",
+        "react",
+        "git",
+        "full",
+        "stack",
+        "software",
+        "rest"
+      ],
+      "missing": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis",
+        "relational",
+        "document",
+        "databases"
+      ],
+      "match_percentage": 47,
+      "top_recommended_keywords": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-24T09:26:21.802683",
+    "_id": "83c1c6da-b323-4444-a7f0-a11bd24ec950",
+    "user_id": "anonymous",
+    "resume_name": "Alex Morgan",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "4642025b-0d95-43db-8429-396c5e9a9396",
+    "resume_id": "demo-resume-1",
+    "overall_score": 82,
+    "score_label": "Strong",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 95,
+      "feedback": "Strong tech foundation identified with good stack coverage.",
+      "strengths": [
+        "Found 17 relevant technical keywords (python, javascript, typescript, react)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Bachelor of Science in Computer Science from University of Texas at Austin",
+        "Includes 2 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Bullet points could further emphasize business outcomes alongside engineering outputs."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "typescript",
+        "react",
+        "git",
+        "full",
+        "stack",
+        "software",
+        "rest"
+      ],
+      "missing": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis",
+        "relational",
+        "document",
+        "databases"
+      ],
+      "match_percentage": 47,
+      "top_recommended_keywords": [
+        "rest api",
+        "junior",
+        "engineer.",
+        "requirements",
+        "apis"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-24T09:26:21.805898",
+    "_id": "4642025b-0d95-43db-8429-396c5e9a9396",
+    "user_id": "anonymous",
+    "resume_name": "Alex Morgan",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "c0b088b2-66a9-412a-88b3-f968dd5ae1ce",
+    "resume_id": "demo-resume-1",
+    "overall_score": 71,
+    "score_label": "Good",
+    "summary_evaluation": {
+      "score": 85,
+      "feedback": "Effective professional summary that concisely communicates career trajectory.",
+      "strengths": [
+        "Includes clear career orientation",
+        "Structured introduction with relevant role context"
+      ],
+      "improvements": []
+    },
+    "technical_skills_analysis": {
+      "score": 50,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 1 relevant technical keywords (git)"
+      ],
+      "improvements": [
+        "Group your technical skills into distinct buckets (e.g. Languages, Frameworks, Cloud/DevOps, Databases)."
+      ]
+    },
+    "soft_skills_analysis": {
+      "score": 64,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Demonstrates interpersonal competencies (communication, adaptability)"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 90,
+      "feedback": "Writing style is clear and free of major typos.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": []
+    },
+    "education_projects_analysis": {
+      "score": 80,
+      "feedback": "Education and project credentials present a solid foundation.",
+      "strengths": [
+        "Clear academic credential: Computer Science / IT from Bachelor of Technology (B.Tech)",
+        "Includes 4 structured portfolio projects"
+      ],
+      "improvements": []
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "git",
+        "software",
+        "engineer.",
+        "rest"
+      ],
+      "missing": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior",
+        "full",
+        "stack",
+        "requirements"
+      ],
+      "match_percentage": 23,
+      "top_recommended_keywords": [
+        "python",
+        "typescript",
+        "react",
+        "rest api",
+        "junior"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-26T10:16:12.763596",
+    "_id": "c0b088b2-66a9-412a-88b3-f968dd5ae1ce",
+    "user_id": "anonymous",
+    "resume_name": "ATHARV KADAM",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  },
+  {
+    "id": "72ec4648-f21d-4043-8ef4-eee345b38cd8",
+    "resume_id": "demo-resume-1",
+    "overall_score": 59,
+    "score_label": "Needs Polish",
+    "summary_evaluation": {
+      "score": 45,
+      "feedback": "Your summary provides an initial overview but can be sharper and more metric-driven.",
+      "strengths": [],
+      "improvements": [
+        "Add a concise 3-4 sentence professional summary highlighting core expertise."
+      ]
+    },
+    "technical_skills_analysis": {
+      "score": 77,
+      "feedback": "Technical skillset covers basics but requires broader modern tooling visibility.",
+      "strengths": [
+        "Found 6 relevant technical keywords (python, javascript, react, docker)"
+      ],
+      "improvements": []
+    },
+    "soft_skills_analysis": {
+      "score": 45,
+      "feedback": "Soft skills could be more tangibly integrated into project delivery descriptions.",
+      "strengths": [
+        "Implicit collaborative delivery in project statements"
+      ],
+      "improvements": [
+        "Illustrate soft skills with actionable evidence (e.g., 'collaborated in an Agile squad of 5' instead of standalone 'good team player')."
+      ]
+    },
+    "grammar_spelling_analysis": {
+      "score": 80,
+      "feedback": "Identified areas where action verbs and active voice will boost readability.",
+      "strengths": [
+        "Consistent bullet styling and professional tone"
+      ],
+      "improvements": [
+        "Remove first-person pronouns ('I', 'my') to follow standard resume convention."
+      ]
+    },
+    "education_projects_analysis": {
+      "score": 35,
+      "feedback": "Projects and academic milestones need enhanced technical descriptions.",
+      "strengths": [],
+      "improvements": [
+        "Specify educational qualification, graduation year, and degree specialization.",
+        "Feature 2-3 substantial capstone or real-world projects showing end-to-end technical execution."
+      ]
+    },
+    "weaknesses_and_missing": [
+      "Missing professional LinkedIn profile URL in contact header.",
+      "Missing GitHub or portfolio link for technical role verification.",
+      "Thin experience and project section; needs additional practical demonstrations of skill."
+    ],
+    "suggestions_for_improvement": [
+      "Adopt the Google X-Y-Z formula for bullets: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+      "Front-load bullet points with dynamic past-tense action verbs rather than task descriptions.",
+      "Ensure single-page format efficiency with standard 10-12pt legible typography.",
+      "Align skill terminology with industry job descriptions to pass recruiter screens."
+    ],
+    "keyword_match": {
+      "matched": [
+        "python",
+        "react",
+        "git",
+        "rest api",
+        "rest",
+        "apis"
+      ],
+      "missing": [
+        "typescript",
+        "junior",
+        "full",
+        "stack",
+        "software",
+        "engineer.",
+        "requirements",
+        "relational"
+      ],
+      "match_percentage": 35,
+      "top_recommended_keywords": [
+        "typescript",
+        "junior",
+        "full",
+        "stack",
+        "software"
+      ]
+    },
+    "disclaimer": "This score is an AI-generated estimate based on best industry practices, not an official ATS score.",
+    "created_at": "2026-11-26T10:16:47.122546",
+    "_id": "72ec4648-f21d-4043-8ef4-eee345b38cd8",
+    "user_id": "anonymous",
+    "resume_name": "Name: Aliasgar Jawadwala   Roll No.: 150",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills."
+  }
+]

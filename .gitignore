@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Production Build
+frontend/dist/
+dist/
+
+# Environment Variables
+.env
+.env.local
+
+# Storage uploads & temporary files
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/exports/*
+!backend/storage/exports/.gitkeep
+
+# Logs & OS Files
+*.log
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,122 @@
+import React from 'react';
+import { FileText, Sparkles, Shield, Heart, Mail, ExternalLink } from 'lucide-react';
+
+interface FooterProps {
+  setActivePage?: (page: string) => void;
+}
+
+export const Footer: React.FC<FooterProps> = ({ setActivePage }) => {
+  return (
+    <footer className="bg-navy-900 text-slate-300 border-t border-navy-800">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-12">
+          
+          {/* Brand Col */}
+          <div className="md:col-span-2 space-y-4">
+            <div className="flex items-center gap-2.5">
+              <div className="w-9 h-9 rounded-xl bg-sky-500 flex items-center justify-center text-white shadow-md shadow-sky-500/20">
+                <FileText className="w-5 h-5 text-white" />
+              </div>
+              <span className="font-extrabold text-xl tracking-tight text-white">
+                AI Resume <span className="text-sky-400">Pro</span>
+              </span>
+            </div>
+            <p className="text-sm text-slate-400 leading-relaxed max-w-md">
+              An intelligent, generative AI career assistant designed to help students, freshers, and professionals craft impactful, professionally phrased, and ATS-optimized resumes that stand out to top recruiters.
+            </p>
+            <div className="flex items-center gap-3 pt-2">
+              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-navy-800 border border-navy-700 text-xs text-sky-400">
+                <Shield className="w-3.5 h-3.5" /> 100% Private & Client-Controlled
+              </div>
+              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-navy-800 border border-navy-700 text-xs text-emerald-400">
+                <Sparkles className="w-3.5 h-3.5" /> OpenAI GPT-4o Integrated
+              </div>
+            </div>
+          </div>
+
+          {/* Platform Links */}
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4">
+              Platform
+            </h4>
+            <ul className="space-y-2.5 text-xs text-slate-400">
+              <li>
+                <button 
+                  onClick={() => setActivePage && setActivePage('upload')}
+                  className="hover:text-sky-400 transition-colors"
+                >
+                  Upload & Parse Resume
+                </button>
+              </li>
+              <li>
+                <button 
+                  onClick={() => setActivePage && setActivePage('analysis')}
+                  className="hover:text-sky-400 transition-colors"
+                >
+                  AI Resume Score & Diagnostics
+                </button>
+              </li>
+              <li>
+                <button 
+                  onClick={() => setActivePage && setActivePage('improve')}
+                  className="hover:text-sky-400 transition-colors"
+                >
+                  AI Rewriter & STAR Method
+                </button>
+              </li>
+              <li>
+                <button 
+                  onClick={() => setActivePage && setActivePage('builder')}
+                  className="hover:text-sky-400 transition-colors"
+                >
+                  3 Designer Resume Templates
+                </button>
+              </li>
+              <li>
+                <button 
+                  onClick={() => setActivePage && setActivePage('dashboard')}
+                  className="hover:text-sky-400 transition-colors"
+                >
+                  User Analytics Dashboard
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          {/* Information & Contact */}
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4">
+              Information & Support
+            </h4>
+            <ul className="space-y-2.5 text-xs text-slate-400">
+              <li className="flex items-center gap-2">
+                <Mail className="w-3.5 h-3.5 text-sky-400" />
+                <span>support@airesumepro.com</span>
+              </li>
+              <li>
+                <span className="text-slate-400">ATS Keyword Analyzer</span>
+              </li>
+              <li>
+                <span className="text-slate-400">DOCX & PDF Dual Export</span>
+              </li>
+              <li>
+                <span className="text-slate-400">Never Hallucinates False Credentials</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        {/* Disclaimer & Bottom Bar */}
+        <div className="mt-12 pt-8 border-t border-navy-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <p className="max-w-2xl text-left leading-relaxed">
+            <span className="font-semibold text-slate-300">Notice:</span> Resume scores generated by AI Resume Pro are predictive estimations calculated using industry best practices and keyword density heuristics. They are not affiliated with or endorsed by any proprietary ATS vendor.
+          </p>
+          <div className="flex items-center gap-4 shrink-0">
+            <span>© {new Date().getFullYear()} AI Resume Pro. All rights reserved.</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};

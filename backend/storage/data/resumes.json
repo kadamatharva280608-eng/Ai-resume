@@ -1,0 +1,881 @@
+[
+  {
+    "_id": "9fc60ea1-2862-43a1-a88c-2001cad92b2c",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-20T18:04:21.593890"
+  },
+  {
+    "_id": "79224875-7220-432e-9fb6-90cfc78e099c",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-20T18:23:23.599888"
+  },
+  {
+    "_id": "4939dec7-55e7-4bb6-8204-03f2d3082d77",
+    "filename": "AI_Resume_Enhancement_Assistant_Project_Document.docx",
+    "file_size": 46147,
+    "raw_text": "GENERATIVE AI & PROMPT ENGINEERING\nAI RESUME\nENHANCEMENT ASSISTANT\nUsing Generative AI to analyse a sample resume and improve its content and professional presentation\nINDIVIDUAL MINI PROJECT\nTable of Contents\n1. Executive Summary and Problem Statement\n2. Project Objectives and Scope\n3. Generative AI Fundamentals\n4. AI Tools Explored and Comparison\n5. Resume Analysis Workflow and Sample Case\n6. Prompt Engineering Lab \u2013 Six Techniques\n7. Initial Prompts vs. Improved Prompts\n8. Output Verification and Responsible AI\n9. Website and Practical Implementation Architecture\n10. Testing Plan, Expected Results and Limitations\n11. Learning Outcomes and Conclusion\n12. References and Submission Evidence\nNote: This is a project documentation draft. Add screenshots, actual tool observations and outputs from your own testing before final submission.\n1. Executive Summary and Problem Statement\nThis mini project explores how Generative Artificial Intelligence (Generative AI) and prompt engineering can help students, fresh graduates and job seekers improve the quality and presentation of their resumes. Many early-career applicants find it difficult to describe their skills, academic projects and learning experiences in concise, relevant language.\n1.1 Problem Identification\n1.2 Proposed AI-Powered Solution\nThe AI Resume Enhancement Assistant is a guided workflow that accepts a sample resume and an optional target job description. An AI model reviews the text, identifies strengths and areas for improvement, suggests clearer wording, and prepares revised content for the user to verify.\nAnalyse the resume\u2019s summary, education, skills and project descriptions.\nIdentify unclear wording, grammar issues and missing information.\nCompare resume content with a supplied target job description.\nSuggest improvements while preserving the candidate\u2019s original facts.\nPrepare an improved draft that the user can edit and format.\nCore principle: AI should improve how a candidate communicates genuine experience. It must not invent qualifications, skills, employment history, project outcomes or achievements.\n2. Project Objectives and Scope\n2.1 Objectives\nUnderstand the role of Generative AI and Large Language Models in text-based tasks.\nExplore multiple AI tools and compare their suitable applications.\nDesign, test and refine prompts using six prompt-engineering techniques.\nDemonstrate resume analysis and rewriting on a fictional or permission-based sample resume.\nVerify AI-generated suggestions for factual accuracy, relevance and clarity.\nPresent the project through a clear, user-friendly website or working prototype.\n2.2 Scope\n2.3 Intended Users\nThe primary users are students, fresh graduates, internship applicants and early-career job seekers who want structured feedback on their resumes.\n3. Generative AI Fundamentals\n3.1 AI, Machine Learning, Deep Learning and Generative AI\n3.2 Large Language Models, Tokens and Context Windows\nA Large Language Model (LLM) processes text as tokens and uses surrounding context to generate a response. Tokens may represent whole words, parts of words or punctuation. A context window is the amount of input and output text a model can consider in one interaction. In this project, the resume and job description form the context for the analysis prompt.\n3.3 How the AI Workflow Works\nInput: the user provides resume text and, optionally, a job description.\nInstruction: a prompt defines the AI\u2019s role, task, constraints and required output format.\nGeneration: the LLM produces structured feedback and rewritten content.\nReview: the user checks the response against the original resume.\nFinalisation: only verified edits are used in the final resume.\n4. AI Tools Explored and Comparative Evaluation\nThe following tools are proposed for exploration. Record actual performance after testing the same sample resume and task in each tool. Availability and features may vary by account and product version.\n4.1 Suggested Comparison Method\nUse the same anonymised sample resume and target job description in each AI assistant.\nUse the same task and constraints for a fair comparison.\nRecord whether each tool identifies the same factual weaknesses.\nCheck whether rewritten content preserves the original facts.\nCompare clarity, relevance, completeness and ease of verification.\nRecord actual observations; do not invent scores or performance statistics.\n5. Resume Analysis Workflow and Sample Case\n5.1 Input Data\nFor the demonstration, use a fictional fresher profile or a resume shared with permission. Remove phone numbers, email addresses, home addresses and other unnecessary personal information before submitting text to an external AI service.\n5.2 Analysis Categories\n5.3 Example of a Responsible Rewrite\nVerification reminder: These rewrites are illustrative. Confirm course, skills, project work and goals before using them.\n6. Prompt Engineering Lab \u2013 Six Techniques\nPrompt engineering means writing clear instructions that guide an AI system toward a useful output. The following prompts are designed for the resume-enhancement task.\n6.1 Zero-Shot Prompting\nPrompt: Analyse the resume text below for clarity, grammar, structure, skills presentation and project descriptions. List strengths, weaknesses and five practical improvements. Do not invent facts. Resume: [paste anonymised resume].\nPurpose: Tests whether the model can perform the task from instructions alone.\n6.2 One-Shot Prompting\nPrompt: Use this example style. Weak bullet: 'Made a website for college.' Improved bullet: 'Created a college website to present event information and student resources.' Now improve this resume bullet: [paste actual bullet]. Preserve only details supported by the original.\nPurpose: Provides one example of the desired transformation.\n6.3 Few-Shot Prompting\nPrompt: Follow these examples: (1) 'Did coding' \u2192 'Practised programming fundamentals using [confirmed language].' (2) 'Made a project' \u2192 'Developed [project] to [verified purpose] using [actual tools].' (3) 'Good at teamwork' \u2192 'Collaborated with [verified group] to complete [actual task].' Now rewrite these resume points: [paste points]. Use placeholders where evidence is missing.\nPurpose: Provides several examples to establish a consistent pattern.\n6.4 Role-Based Prompting\nPrompt: Act as an experienced resume reviewer for entry-level technology roles. Review this anonymised fresher resume. Give constructive feedback on clarity, relevance, grammar and project descriptions. Do not assume work experience or advanced skills. Resume: [paste resume].\nPurpose: Assigns a professional perspective and intended audience.\n6.5 Contextual Prompting\nPrompt: Context: I am a [year/degree] student applying for [internship/job role]. My confirmed skills are [list]. My project details are [facts]. Target job description: [paste description]. Compare the resume with the job description. Separate confirmed matching skills, missing evidence and skills I may consider learning. Do not claim I possess skills that are not in my resume.\nPurpose: Adds candidate context and target role.\n6.6 Self-Verification Prompting\nPrompt: Review your rewritten resume against the original. For every factual claim, identify supporting original text. Mark unsupported claims as 'Needs confirmation' and remove invented details. Check names, dates, qualifications, skills, tools, project outcomes and numbers. Return a verification table and corrected version.\nPurpose: Asks the model to check its output; a human must still verify the result.\n7. Initial Prompts vs. Improved Prompts\n7.1 Iteration and Refinement\nIf the AI writes an exaggerated project description, refine the prompt: \u201cUse only facts in the source text. If a tool, metric or result is not provided, insert [NEEDS CONFIRMATION] rather than guessing.\u201d\n8. Output Verification and Responsible AI\n8.1 Common AI Errors\nUnsupported claims: AI may add tools, skills, metrics or achievements not supplied.\nMisinterpretation: AI may misunderstand a project or overstate the candidate\u2019s contribution.\nGeneric advice: AI may suggest broad improvements unrelated to the target role.\nFormatting issues: copied text may not retain the intended layout.\n8.2 Verification Checklist\n\u2610 Candidate name, education, institution and dates match the source.\n\u2610 Every listed skill is genuinely known by the candidate.\n\u2610 Project tools, features and contributions are accurate.\n\u2610 No invented experience, certification, grades, metrics or awards appear.\n\u2610 Suggested keywords are relevant and not falsely presented as existing skills.\n\u2610 Grammar and formatting have been reviewed by a person.\n\u2610 Sensitive personal information has been removed from test inputs where possible.\n8.3 Responsible AI Practices\nUse a fictional or permission-based resume. Share only the minimum information needed. Review the privacy terms of external AI services before uploading personal documents. Treat AI output as a draft, not an authoritative assessment. The final resume remains the candidate\u2019s responsibility.\nImportant: An AI-generated score is an estimate, not an official ATS score, hiring decision or guarantee of employment.\n9. Website and Practical Implementation Architecture\nThe website can present the project report and provide a practical resume-analysis demonstration. A simple report website can be built with HTML5 and CSS3. A live AI analysis feature requires a backend service and a securely configured AI API.\n9.1 User Journey\nUser opens the website and reads the project introduction.\nUser uploads a PDF/DOCX resume or pastes anonymised resume text.\nUser optionally adds a target job description.\nBackend validates the file and extracts readable text.\nAI receives a structured prompt and returns feedback.\nWebsite displays strengths, improvement areas and rewritten content.\nUser edits and verifies suggestions before exporting the final resume.\n9.2 Suggested Website Pages\n9.3 Suggested API Endpoints\nFor a student demonstration, the first version can be limited to upload, analysis and an editable text preview. Authentication, persistent history and multiple export templates can be later enhancements.\n10. Testing Plan, Expected Results and Limitations\n10.1 Test Cases\n10.2 Expected Results\nUsers receive structured feedback on resume content and presentation.\nVague wording can be rewritten more clearly.\nJob-description comparison can highlight relevant evidence and possible gaps.\nThe prompt lab demonstrates how prompt structure affects output.\nVerification reduces the risk of fabricated resume details.\n10.3 Limitations\nScanned PDFs may require OCR before text can be analysed.\nAI feedback depends on input quality and completeness.\nDifferent models may produce different suggestions.\nKeyword matching does not reproduce every employer\u2019s ATS rules.\nAI cannot independently verify a candidate\u2019s real skills or qualifications.\nLive AI features require API access, network connectivity and secure key management.\n11. Learning Outcomes and Conclusion\n11.1 Learning Outcomes\nUnderstood basic concepts of Generative AI and Large Language Models.\nExplored how AI tools support writing, review, language correction and design.\nPractised six prompt-engineering techniques.\nLearned to refine prompts using context, constraints and output formats.\nRecognised hallucinations, privacy risks and the importance of human verification.\nConnected a real-world problem to a practical AI-assisted workflow.\n11.2 Conclusion\nThe AI Resume Enhancement Assistant demonstrates a practical use of Generative AI and prompt engineering in career preparation. It can help users express genuine skills and project experience more clearly, identify areas that need attention and prepare a more organised resume draft. The project also highlights that AI-generated content must be checked carefully. Responsible use combines AI assistance with human judgement, privacy protection and factual accuracy.\nFinal takeaway: Generative AI is most useful when it acts as an assistant for drafting and feedback\u2014not as a source of invented credentials or a replacement for the candidate\u2019s judgement.\n12. References and Submission Evidence\n12.1 Official Documentation\nOpenAI API documentation: https://developers.openai.com/api/docs/\nFastAPI documentation: https://fastapi.tiangolo.com/\nReact documentation: https://react.dev/learn\nMongoDB documentation: https://www.mongodb.com/docs/\nPython documentation: https://docs.python.org/3/\n12.2 Evidence to Add Before Submission\n\u2610 Screenshot of the sample resume used, with personal data removed.\n\u2610 Screenshots of each AI tool tested and prompts used.\n\u2610 Screenshots of initial and improved prompt outputs.\n\u2610 Screenshot of website upload and analysis pages.\n\u2610 Screenshot of final verified resume preview or export.\n\u2610 Brief notes describing what worked, what did not and what was changed.\n12.3 Project Details to Finalise\nSubmitted by | Academic details\nAtharv Kadam | B.Tech 2026\u20132030\nITM Skills University | Domain: Generative AI\nSubmitted to: [Faculty Name] | Academic year: 2026\u201327\nProblem | Existing approach | Identified gap\nUnclear content | Students write objectives and project descriptions manually or copy generic examples. | Wording may be vague and may not communicate the candidate\u2019s actual contribution.\nLanguage and structure issues | Templates improve layout; spell-checkers identify some language errors. | A template alone does not provide contextual feedback on content relevance.\nLimited job alignment | Applicants manually compare resumes with job descriptions. | It can be difficult to identify relevant keywords and missing evidence consistently.\nIncluded in scope | Outside the guaranteed scope\nResume text extraction; AI feedback; rewriting suggestions; job-description comparison; resume preview/export. | Guaranteeing interviews or employment; compatibility with every employer\u2019s ATS; automatic credential verification.\nA demonstration using sample data and a documented prompt workflow. | Making hiring decisions or ranking real candidates for employers.\nConcept | Simple explanation | Connection to this project\nArtificial Intelligence | A broad field focused on systems performing tasks associated with human reasoning or decision-making. | The assistant applies AI to resume review.\nMachine Learning | A branch of AI in which systems learn patterns from data. | Language models are developed using machine-learning methods.\nDeep Learning | A type of ML that uses multi-layer neural networks. | Modern language models use deep-learning architectures.\nGenerative AI | AI that can generate new content such as text, images or code. | The system generates rewritten summaries and improvement suggestions.\nTool | Project application | Strength to explore | Limitation / mitigation\nChatGPT | Resume review, rewriting and prompt iteration. | Structured feedback and flexible instructions. | May add unsupported claims; verify every statement.\nGoogle Gemini | Alternative resume analysis and job-skill brainstorming. | Useful second opinion and drafting support. | Check generated details and consistency.\nClaude | Detailed review of clarity, tone and structure. | Long-form critique and editing suggestions. | Review for omissions or unsupported assumptions.\nGrammarly | Grammar, spelling and sentence clarity. | Focused language-level corrections. | Does not replace role-specific content review.\nCanva | Resume layout, visual hierarchy and template design. | Helps present verified content clearly. | A template does not guarantee ATS compatibility.\nResume section | Illustrative sample content\nCandidate | Fictional fresher \u2013 Rahul Sharma\nEducation | B.Tech in Computer Science (sample profile)\nSkills | C programming, HTML and CSS (only if confirmed in the sample)\nProject | Student Management System \u2013 sample academic project\nOriginal objective | \u201cI want a good job in a good company.\u201d\nCategory | What the AI should review\nProfessional summary | Clarity, relevance, length and supported claims.\nSkills | Whether skills are clearly grouped and actually demonstrated.\nProjects | Objective, tools used, personal contribution and verifiable outcome.\nEducation | Readable degree, institution and dates; no invented grades.\nLanguage | Grammar, spelling, repetition and professional tone.\nJob alignment | Overlap between documented skills and target job requirements.\nBefore | Possible improved version\n\u201cI want a good job in a good company.\u201d | \u201cMotivated computer science student seeking an internship to apply programming fundamentals, develop practical problem-solving skills and contribute to supervised technology projects.\u201d\n\u201cMade a student project.\u201d | \u201cDeveloped an academic project focused on organising student information. Add the actual tools, features and personal contribution before using this description.\u201d\nTask | Initial prompt | Improved prompt | Why it is better\nCareer objective | Write a good career objective. | Write a concise objective for a [degree/year] student applying for [role]. Use only confirmed skills and goals. Do not invent experience. | Defines audience, purpose and factual constraints.\nProject description | Improve my project description. | Rewrite this project description using the actual objective, tools, features and my contribution. Ask for missing facts instead of inventing them. | Requests evidence-based detail.\nSkills analysis | Suggest skills for my resume. | Compare my listed skills with this job description. Separate skills already demonstrated from skills to learn; do not add recommendations to my existing-skill list. | Prevents recommended skills being misrepresented as current abilities.\nLayer | Suggested technology | Responsibility\nPresentation | HTML5/CSS3 or React + TypeScript | Landing page, upload form, dashboard and resume preview.\nBackend | Python FastAPI | File validation, text extraction, API endpoints and AI requests.\nAI service | OpenAI API or another selected LLM provider | Resume analysis, rewriting and structured feedback.\nDocument processing | pypdf and python-docx | Extract text from supported PDF and DOCX files.\nDatabase (optional MVP) | MongoDB | Store user profiles and analysis history with consent.\nExport | ReportLab / python-docx | Generate downloadable PDF or DOCX output.\nPage | Main elements\nHome | Project title, purpose, benefits and how it works.\nUpload Resume | File upload, guidance and target job description field.\nAnalysis Dashboard | Estimated score, strengths, weaknesses and recommendations.\nPrompt Lab | Six prompt techniques with copy-ready examples.\nBefore & After | Side-by-side original and improved wording.\nVerification | Factual accuracy checklist and responsible AI guidance.\nResume Preview | Editable content and export controls.\nEndpoint | Purpose\nPOST /analyze | Accept resume and optional job description; return analysis.\nPOST /improve | Generate revised sections from verified source content.\nPOST /export | Generate a downloadable document from user-approved content.\nGET /health | Check whether the backend service is running.\nTest | Action | Expected behaviour\nValid PDF | Upload readable PDF within size limit. | Text is extracted and sent for analysis.\nValid DOCX | Upload DOCX within size limit. | Paragraph text is extracted.\nUnsupported file | Upload unrelated file type. | Clear validation message is displayed.\nEmpty/scanned PDF | Upload PDF with no extractable text. | Ask for readable text or OCR support.\nNo job description | Analyse without a target role. | General resume feedback is returned.\nJob description provided | Analyse with target role. | Distinguish documented matches from missing evidence.\nUnsupported AI claim | Compare rewrite with original. | Unsupported claims are flagged or removed before approval.\nItem | To be completed\nFaculty / mentor name | [Enter faculty name]\nAI tools actually tested | [Record tools used]\nSample resume source | [Fictional / permission-based]\nWebsite URL | [Add after deployment]\nScreenshots and observations | [Insert actual evidence]\nSubmission date | [Enter date]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ENHANCEMENT ASSISTANT",
+        "email": "",
+        "phone": "",
+        "location": "Testing Plan, Expected",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "",
+      "skills": [
+        {
+          "category": "Languages & Frameworks",
+          "skills": [
+            "Python",
+            "JavaScript",
+            "React"
+          ]
+        },
+        {
+          "category": "Tools & Technologies",
+          "skills": [
+            "Git",
+            "Docker",
+            "REST APIs"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [],
+      "projects": [],
+      "certifications": []
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-20T18:31:23.128584"
+  },
+  {
+    "_id": "0c69f9f0-88bb-412a-8e60-43985cf89ade",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-20T18:31:57.054100"
+  },
+  {
+    "_id": "c857a3c4-8dde-4ff8-abf6-cc69cbcb9b47",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-20T18:47:51.210828"
+  },
+  {
+    "_id": "a25462cb-2b7f-49e0-9480-5f3b5ef2d6e7",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-21T07:00:33.649423"
+  },
+  {
+    "_id": "2f4af748-1a74-4135-bcb2-59c6c6d31727",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-23T10:17:52.433524"
+  },
+  {
+    "_id": "f2d555a0-8120-478c-b423-b6bd06655a83",
+    "filename": "Atharv_Kadam_Resume.pdf",
+    "file_size": 27990,
+    "raw_text": "ATHARV KADAM\n Aspiring Software Engineer | B.Tech Student\n 9152937995   |   kadamatharva280608@gmail.com   |   [City, State]\nPROFESSIONAL SUMMARY\nMotivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nEDUCATION\nBachelor of Technology (B.Tech) \u2013 Computer Science / IT\nITM Skills University   |   2026\u20132030   |   Currently pursuing\nTECHNICAL SKILLS\nProgramming: C programming\nWeb Technologies: HTML, CSS\nAreas of Interest: Software Development, Web Development, Problem-Solving\nPROJECTS\nPLANDOM \u2013 Event Planning Website\nPersonal project focused on an event-planning website concept. Explores the use of web technologies to create an online\nevent-planning experience.\nTechnologies: [Add confirmed technologies used]\nSOFT SKILLS\nCommunication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn\nCERTIFICATIONS\n[Add certifications when completed]\nCAREER OBJECTIVE\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "ATHARV KADAM",
+        "email": "kadamatharva280608@gmail.com",
+        "phone": "9152937995",
+        "location": "City, State",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "Motivated Computer Science / IT student pursuing a Bachelor of Technology at ITM Skills University. Interested in software\ndevelopment, web technologies, and problem-solving, with foundational knowledge of C programming, HTML, and CSS.\nEager to apply technical knowledge, build practical skills, and grow as a Software Engineer.\nTo build a career as a Software Engineer by continuously strengthening programming knowledge, learning modern\ntechnologies, gaining practical experience, and contributing to meaningful software development projects.\nADDITIONAL INFORMATION\nLinkedIn: [Add LinkedIn profile]   |   GitHub: [Add GitHub profile, if available]",
+      "skills": [
+        {
+          "category": "Programming",
+          "skills": [
+            "C programming"
+          ]
+        },
+        {
+          "category": "Web Technologies",
+          "skills": [
+            "HTML",
+            "CSS"
+          ]
+        },
+        {
+          "category": "Areas of Interest",
+          "skills": [
+            "Software Development",
+            "Web Development",
+            "Problem-Solving"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [
+        {
+          "id": null,
+          "institution": "Bachelor of Technology (B.Tech)",
+          "degree": "Computer Science / IT",
+          "field_of_study": "",
+          "graduation_year": "",
+          "gpa": "",
+          "highlights": []
+        },
+        {
+          "id": null,
+          "institution": "ITM Skills University",
+          "degree": "2026",
+          "field_of_study": "",
+          "graduation_year": "2030",
+          "gpa": "",
+          "highlights": []
+        }
+      ],
+      "projects": [
+        {
+          "id": null,
+          "title": "PLANDOM \u2013 Event Planning Website",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Personal project focused on an event-planning website concept. Explores the use of web technologies to create an online"
+          ]
+        },
+        {
+          "id": null,
+          "title": "event-planning experience.",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "Technologies",
+          "role": "",
+          "technologies": [
+            "[Add confirmed technologies used]"
+          ],
+          "link": "",
+          "description": "",
+          "bullet_points": []
+        },
+        {
+          "id": null,
+          "title": "SOFT SKILLS",
+          "role": "",
+          "technologies": [],
+          "link": "",
+          "description": "",
+          "bullet_points": [
+            "Communication   \u007f   Teamwork   \u007f   Creativity   \u007f   Problem-Solving   \u007f   Adaptability   \u007f   Willingness to Learn"
+          ]
+        }
+      ],
+      "certifications": [
+        "[Add certifications when completed]"
+      ]
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-26T10:16:08.648481"
+  },
+  {
+    "_id": "e158d01d-623a-4f7e-ba0c-4341810b7114",
+    "filename": "Assignment_9_Atharv_Kadam_Final.pdf",
+    "file_size": 550101,
+    "raw_text": "Name: Aliasgar Jawadwala   Roll No.: 150096726053   Batch: Tim Cook   Date: 24 November 2026\nQ1. Answer briefly\na. What is a logic gate? What do 1 and 0 mean in our circuits?\n A logic gate is a circuit that takes one or more inputs (1 or 0) and gives an output (1 or 0) according to a\nfixed rule. In our circuits, 1 means ON: a closed switch, voltage present, LED glowing. 0 means OFF: an\nopen switch, no voltage, LED off.\nb. Which connection makes an AND gate, and which an OR gate?\n Switches in series make an AND gate (both must be closed). Switches in parallel make an OR gate\n(either one closed is enough).\nc. Output expressions.\n AND: Y = A \u00b7 B. OR: Y = A + B. NOT: Y = \u25a0 (A with a bar, the inverse of A).\nd. One real-life example of each.\n AND: a microwave oven works only when the door is closed AND the start button is pressed. OR: a\ndoorbell rings when either the front-door button OR the back-door button is pressed. NOT: a door alarm\nthat sounds when the door is NOT closed.\nQ2. Circuit diagrams (9 V battery, two switches, 1 k\u2126 resistor, LED)\na. AND gate: switches A and B in series\n9 V\n+\nA\nB\n 1 k\u2126\nLED\nThe LED glows only when both A and B are closed, because current has one path through both\nswitches.\nb. OR gate: switches A and B in parallel\n9 V\n+\nA\nB\n1 k\u2126\nLED\nThe LED glows when A or B (or both) is closed, because either switch completes the path.\nQ3. NOT gate with a transistor\na. Why is the LED OFF when switch A is ON?\n With A ON, current flows through the 10 k\u2126 resistor into the base and the transistor turns ON. The LED\nbranch is connected between the 1 k\u2126 resistor and the collector, so the ON transistor pulls the collector\nclose to ground (about 0.2 V). The voltage across the LED then falls below its forward voltage and the\nName: Atharv Kadam   Roll No.: 150096726050   Batch: Tim Cook   Date: 24 November 2026\ncurrent bypasses it through the transistor, so the LED is OFF. With A OFF, the transistor is OFF, so the\ncurrent flows through the LED and it glows. The output is the inverse of the input.\nb. In the door alarm, what does the switch represent and when does the buzzer sound?\nQ4. Truth table\nA B AND (A \u00b7 B) OR (A + B) NOT A\n0 0 0 0 1\n0 1 0 1 1\n1 0 0 1 0\n1 1 1 1 0\nQ5. Tinkercad practical\nTinkercad link:\na. AND gate: all four input combinations (A = left switch, B = right switch)\nA = 0, B = 0: LED OFF\n A = 0, B = 1: LED OFF\nhttps://www.tinkercad.com/things/iN562chTZkE-assignment9?\nsharecode=BYw-6qTcbO8wd6fl1ljGXGy8YyKpv4Dq0e-54RGFcII\nTinkercad link: https://www.tinkercad.com/things/hJ2w2jmQfkC-atharv-of-assignment9?\nsharecode=tdZqYukEALvkPCM0LHt2oEL7RK_pKF7cJhs6Fvpou6M\nA = 1, B = 0: LED OFF\n A = 1, B = 1: LED ON\nb. NOT gate and door alarm\nSwitch A OFF: transistor OFF, LED ON\n Switch A ON: transistor ON, LED OFF\nOR gate: all four input combinations (A = left switch, B = right switch)\nA = 0, B = 0: LED OFF\n A = 0, B = 1: LED ON\n A = 1, B = 0: LED ON\n A = 1, B = 1: LED ON\n\nDoor alarm, piezo in place of the LED. Switch A ON (door closed): transistor ON, buzzer silent",
+    "target_job": "Junior Full-Stack Software Engineer. Requirements: React, TypeScript, Python, REST APIs, Git, relational or document databases, and strong problem-solving skills.",
+    "content": {
+      "contact": {
+        "name": "Name: Aliasgar Jawadwala   Roll No.: 150",
+        "email": "",
+        "phone": "1500967260",
+        "location": "OFF, LED",
+        "linkedin": "",
+        "github": "",
+        "portfolio": ""
+      },
+      "career_objective": "",
+      "professional_summary": "",
+      "skills": [
+        {
+          "category": "Languages & Frameworks",
+          "skills": [
+            "Python",
+            "JavaScript",
+            "React"
+          ]
+        },
+        {
+          "category": "Tools & Technologies",
+          "skills": [
+            "Git",
+            "Docker",
+            "REST APIs"
+          ]
+        }
+      ],
+      "experience": [],
+      "education": [],
+      "projects": [],
+      "certifications": []
+    },
+    "user_id": "anonymous",
+    "uploaded_at": "2026-11-26T10:16:45.548961"
+  }
+]
